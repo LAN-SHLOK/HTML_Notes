@@ -1,0 +1,119 @@
+#Amazon{
+    display: flex;
+    align-items: center;
+    font-size: medium;
+    color: rgb(231, 121, 17);
+    padding: 10px;
+}
+#Navbar{
+    background-color: black;
+    display: flex;
+    font-size: medium;
+    height: 50px;
+    width: 100%;
+    flex-direction: row;
+    align-content: row;
+    border-radius: 5px;
+    border-color:wheat ;
+    border: 10px;
+    align-items: center;
+    justify-content:center;
+}
+#AboutUs{
+color: aliceblue;
+padding: 10px;
+}
+#Home{
+color: aliceblue;
+padding: 10px;
+}
+#Product{
+color: aliceblue;
+padding: 10px;
+}
+#Contact{
+color: aliceblue;
+padding: 10px;
+}
+#searchbar{
+    display: flex;
+    border-radius: 12px;
+    justify-content: center;
+    align-items: center;
+    color: #E57373;
+    align-items: center;
+}
+#search-input{
+    text-align: center;
+     border-radius:5px;
+    background-color: mintcream;
+    color: #000;
+    align-items: center;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+#button{
+    padding-left: 10px;
+    color: white;
+    background-color:#E57373;
+    border-radius: 5px
+}   
+  #hero-page{
+    height: 1200px;
+    width:100%;
+    background-color: #7e7cff;
+    border-radius:3px;
+    display: flex;
+    justify-content: center;
+  }
+ 
+#card1 {
+    background: #fffbfb;
+    border-radius: 20px;
+    height: 200px;
+    width: 400px;
+    display: flex;
+     position:relative;
+    /* top: px;                                                       */
+}
+ 
+#card2 {
+    background: #fffbfb;
+    height: 200px;
+    width: 400px;
+    border-radius: 20px;
+  }
+ 
+#card3 {
+    height: 200px;
+    border-radius: 20px;
+    width: 400px;
+    background: #fffbfb;
+  }
+.cardclass {
+  height: 200px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  justify-content: center;
+}
+
+.cardclass > div {
+  background: #f0f0f0;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 30px;
+  width: 150px;
+  text-align: center;
+  font-weight: 600;
+  font-family: Arial, sans-serif;
+  color: #333;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cardclass > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}

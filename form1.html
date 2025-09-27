@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <table align="center">
+        <form method="get" action="Table.html">
+            <fieldset>
+                <legend>Registration form for UPSC Exam</legend>
+                <!--Text-->
+                <label>First Name :
+                    <input type="text" name="firstName" name="fn" id="" placeholder="Enter Your First Name" required
+                        minlength="0" autocomplete="off" autofocus spellcheck="true"><br><br>
+                    <label>
+                        Last Name :
+                        <input type="text" name="ln" placeholder="Enter Your Last Name" required minlength="8"><br><br>
+                        <!--email-->
+                        <label>Email&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="email"
+                                name="" placeholder="Enter your email address" required minlength="2"><br><br>
+                            <!--Number-->
+                            <label>Age :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp<input
+                                    type="number" min="8" max="50" value="18" spellcheck="true"><br><br>
+                                <!--Radio-->
+                                <label>Sex
+                                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp</label>
+                                <label for="male">Male</label>
+                                <input type="radio" name="Sex" value="male" checked>
+                                <label for="female">Female</label>
+                                <input type="radio" name="Sex" value="female">
+                                <br>
+                                <br>
+                                <!--Textarea-->
+                                <label>Address :
+                                    <textarea placeholder="Enter your address" minlength="10" maxlength="30"
+                                        spellcheck="true"></textarea><br><br>
+                                </label><br><br>
+                                <!--DropDown-->
+                                <label>City : <select>
+                                        <option disabled hidden selected>---Select City---</option>
+                                        <optgroup label="gujarat">
+                                            <option>Ahmedabad</option>
+                                            <option>Surat</option>
+                                        </optgroup>
+                                    </select></label>
+                                <!--text-->
+                                <label>University Name : <input type="" name="uni" id="t4"
+                                        placeholder="Enter name of university" required value="LJKU" hidden
+                                        spellcheck="true"><br><br>
+                                    <label>Add File : &nbsp;&nbsp;&nbsp;&nbsp;<input type="file"
+                                            accept=".jpg,.jpeg,.gif,.png">
+                                        <br>
+                                        <br>
+                                        <!--Date-->
+                                        <label>Input Date :
+                                            <input type="date" min="2000-01-01" max="2025-01-01"
+                                                value="2005-05-06"><br><br>
+                                            <!--Color-->
+                                            <label>Color picker: <input type="color" value="rgb(46,245,232)"><br><br>
+                                                <!--Submit-->
+                                                <label><input type="submit" name="SubmitData" required>
+                                                    <!--Reset-->
+                                                    <label>&nbsp;&nbsp;&nbsp;&nbsp;<input type="reset" name="ResetData"
+                                                            placeholder="Click me to reset">
+                                                        <br><br>
+                                                        <!--Range-->
+                                                        <label>Price : 0
+                                                            <input type="range" min="0" max="5000"
+                                                                value="4000">5000</label>
+                                                        <br><br>
+                                                        <!--Checkbox-->
+                                                        <label>Hobbies :</label>
+                                                        <label>Cricket<input for="Cricket" type="checkbox" name="Hobby"
+                                                                checked>
+                                                            <label>Gaming<input for="Gaming" type="checkbox"
+                                                                    name="Hobby">
+                                                                <label>Lurking<input for="Lurking" type="checkbox"
+                                                                        name="Hobby">
+                                                                    <label>Drama<input for="Drama" type="checkbox"
+                                                                            name="Hobby">
+                                                                        <br><br>
+                                                                        <!--Datalist-->
+                                                                        <label>browsers :<input type="text"
+                                                                                list="browsers" name="browsers"></label>
+                                                                        <datalist id="browsers">
+                                                                            <option value="chrome">
+                                                                            <option value="Firefox">
+                                                                            <option value="OperaGX">
+                                                                            <option value="Safari"></option>
+                                                                        </datalist>
+            </fieldset>
+        </form>
+    </table>
+</body>
+
+</html>
